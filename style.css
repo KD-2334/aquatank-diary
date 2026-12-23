@@ -126,3 +126,20 @@ header.top{padding:10px 16px}.right{width:100%;justify-content:space-between;gap
 .langs{position:absolute;right:16px;top:8px}
 .right nav.menu a{padding:8px 0}
 }
+
+/* App Storeの公式バッジとQRコード */
+.as-row{display:flex;align-items:center;justify-content:center;gap:20px}
+.as-badge{display:inline-block;flex:none}
+.as-badge img{display:block;height:54px;width:auto}
+.as-badge img[data-lang]{border:0;border-radius:0}
+.as-div{width:1px;height:44px;background:var(--line);flex:none}
+.as-qr{display:inline-flex;padding:4px;border-radius:10px;background:#fff;flex:none}
+.as-qr img{display:block}
+.as-label{font-size:.8rem;font-weight:600;color:var(--muted);white-space:nowrap}
+.more-apps{margin-bottom:22px}
+.more-apps b{display:block;margin-bottom:6px;color:var(--text)}
+.more-apps a{display:inline-block;margin:0 8px;padding:4px 0}
+.as-big{flex:none!important;display:flex;flex-direction:column;align-items:center;gap:8px}
+.as-big .as-qr{padding:10px;border-radius:16px}
+@media(max-width:1000px){.cta .as-label{display:none}}
+@media(max-width:860px){.as-div,.as-qr,.as-label,.as-big{display:none}}
